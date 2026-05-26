@@ -1,4 +1,4 @@
-# HC-SR04 — Sample Code
+# HC-SR04 — ultrasonic distance sensor
 
 Sample sketch for the **[HC-SR04 Ultrasonic Distance Sensor](https://circuit.rocks/products/ultrasonic-ranging-sensor-hc-sr04-and-bracket-for-distance-sensors-in)**, sold by [Circuitrocks](https://circuit.rocks/).
 
