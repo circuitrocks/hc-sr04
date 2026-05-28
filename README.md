@@ -52,7 +52,7 @@ This example measures distance using built-in Arduino functions only — **no ex
 
 ## Datasheet
 
-[HC-SR04 datasheet (SparkFun, PDF)](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
+[HC-SR04 datasheet & pinout (docs.circuit.rocks)](https://docs.circuit.rocks/sensors/hc-sr04/)
 
 ## License
 
